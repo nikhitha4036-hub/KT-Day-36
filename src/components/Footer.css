@@ -1,0 +1,14 @@
+.site-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 50;
+  background: #254a42;
+  color: #fffefa;
+  padding: 18px clamp(16px,4vw,40px);
+  margin-top: 40px;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; display:flex; justify-content:space-between; align-items:center }
+.brand { font-family: 'Playfair Display', Georgia, serif; font-weight:700; color: #e0ac6d }
+.muted { color: rgba(255,255,255,0.85); margin-top:6px }
+
+@media (max-width:600px){ .footer-inner { flex-direction:column; gap:12px; text-align:center } }
